@@ -124,7 +124,7 @@ namespace ASC_ode
       result.deriv()[i] = (a.deriv()[i] * b.value() - a.value() * b.deriv()[i]) / (b.value() * b.value());
     return result;
   }
-  // sin and cos of doubles must still be found next to the AutoDiff versions
+  // math functions must still be found next to the AutoDiff versions
   using std::sin;
   using std::cos;
 
